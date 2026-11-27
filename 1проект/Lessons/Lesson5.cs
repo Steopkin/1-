@@ -62,23 +62,46 @@ namespace _1проект.Lessons
             Console.WriteLine("0 - Выход");
         }
 
-        public static void DifferentMethods()
+        // Задача: написать метод Greet(string name, int age),
+        // который выводит «Привет, {подставить имя}! Тебе {подставить возраст} лет.»
+        // Вызвать для трёх разных людей
+        public static void GreetThreePeople()
         {
-            // Написать метод Greet(string name, int age) ,
-            // который выводит «Привет, {подставить имя}! Тебе {подставить возраст} лет.» Вызвать для трёх разных людей.
-
-            /*
             Greet(17, "Stepa");
             Greet(25, "Sasha");
             Greet(9, "Misha");
+        }
 
-            string returned_name = Greet_2(10, "Sveta");
-            Console.WriteLine("Имя, которое мы вернули из метода: " + returned_name);
-            string returned_name_2;
-            returned_name_2 = Greet_2(20, "Anna");
-            Console.WriteLine(Greet_2(30, "Victor"));
-            */
+        // Метод с параметрами: здоровается с человеком по имени и возрасту
+        public static void Greet(int age, string name)
+        {
+            Console.WriteLine($"Привет, {name} Тебе {age} лет");
+        }
 
+        // Пример: значение, которое метод возвращает через return, можно сохранить в переменную
+        // или сразу вывести на экран
+        public static void ReturnValueExample()
+        {
+            string returnedName = GreetAndReturnName(10, "Sveta");
+            Console.WriteLine("Имя, которое мы вернули из метода: " + returnedName);
+
+            string returnedName2;
+            returnedName2 = GreetAndReturnName(20, "Anna");
+
+            Console.WriteLine(GreetAndReturnName(30, "Victor"));
+        }
+
+        // Метод с возвращаемым значением: здоровается и возвращает имя наружу
+        public static string GreetAndReturnName(int age, string name)
+        {
+            Console.WriteLine($"Привет, {name} Тебе {age} лет");
+            return name;
+        }
+
+        // Пример: результат метода SquareArea можно сразу вывести, сохранить в переменную
+        // и использовать в вычислениях
+        public static void SquareAreaExample()
+        {
             Console.WriteLine(SquareArea(100));
             int result;
             result = SquareArea(50);
@@ -87,27 +110,11 @@ namespace _1проект.Lessons
             int sum = result + number;
         }
 
+        // Метод с возвращаемым значением: считает площадь квадрата со стороной a
         public static int SquareArea(int a)
         {
             int area = a * a;
             return area;
-        }
-
-
-
-
-
-        public static void Greet(int age, string name)
-        {
-            Console.WriteLine($"Привет, {name} Тебе {age} лет");
-
-        }
-        public static string Greet_2(int age, string name)
-        {
-            Console.WriteLine($"Привет, {name} Тебе {age} лет");
-
-            return name;
-
         }
     }
 }
