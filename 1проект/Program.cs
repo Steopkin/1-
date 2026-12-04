@@ -63,22 +63,57 @@ static void ExampleWithArray()
     */
 
     // Задача 1: Пользователь вводит 6 оценок с клавиатуры, программа сохраняет их в массив и выводит в обратном порядке.
-    RandNumber();
+    //RandNumber();
 
     static void RandNumber()
     {
 
-        int[] number = new int[6];
-        number[0] = Convert.ToInt32(Console.ReadLine());
-        number[1] = Convert.ToInt32(Console.ReadLine());
-        number[2] = Convert.ToInt32(Console.ReadLine());
-        number[3] = Convert.ToInt32(Console.ReadLine());
-        number[4] = Convert.ToInt32(Console.ReadLine());
-        number[5] = Convert.ToInt32(Console.ReadLine());
+        int[] number = new int[12];
+        
+        for (int i = 0; i < number.Length; i++)
+        {
+             number[i] = Convert.ToInt32(Console.ReadLine());
+        }
 
         for (int i = number.Length - 1; i >= 0; i--)
         {
-            Console.WriteLine(i + "число" + number[i]);
+            Console.WriteLine(i + "число: " + number[i]);
         }
 
     }
+/*
+int[] grades = { 2, 3, 5, 4, 5 };
+for (int i =0; i < grades.Length; i++)
+{
+    grades[i] = grades[i] + 2;
+    Console.Write(grades[i] + " ");
+}
+Console.WriteLine();
+
+
+int sum = 0;
+foreach (int i in grades)
+{
+    sum += i;
+    Console.Write(i + " ");
+}
+Console.WriteLine("sum= "+ sum);
+*/
+
+
+// Задача 2: Дан массив оценок за четверть.
+// Вывести средний балл,
+// лучшую оценку,
+// количество пятёрок.
+
+int[] grades = { 2, 3, 5, 4, 5 };
+PrintGrades(grades);
+
+static void PrintGrades(int[] grades)
+{
+    foreach (int grade in grades)
+    {
+        Console.WriteLine(grade + " ");
+    }
+    Console.WriteLine();
+}
