@@ -1,4 +1,6 @@
-﻿using System.Text;
+﻿using System.Diagnostics.CodeAnalysis;
+using System.Reflection.Metadata.Ecma335;
+using System.Text;
 
 {
     Console.OutputEncoding = Encoding.UTF8;
@@ -106,9 +108,10 @@ Console.WriteLine("sum= "+ sum);
 // лучшую оценку,
 // количество пятёрок.
 
-int[] grades = { 2, 3, 5, 4, 5 };
+int[] grades = { 2, 3, 5, 4, 5,6,7,5,3,4,6,2,3,5 };
 PrintGrades(grades);
-
+CountGrades(grades);
+CountBest(grades);
 static void PrintGrades(int[] grades)
 {
     foreach (int grade in grades)
@@ -117,3 +120,31 @@ static void PrintGrades(int[] grades)
     }
     Console.WriteLine();
 }
+
+static void CountGrades(int[] grades)
+{
+    int sum1 = 0;
+    foreach (int grade in grades)
+    {
+        
+        sum1 += grade;
+    }
+        Console.WriteLine((double)sum1 / grades.Length);
+    
+        
+}
+static void CountBest(int[] grades)
+{
+    int best = grades[0];
+
+    foreach(int grade in grades)
+    {
+        if(grade > best)
+        {
+            best = grade;
+        }
+    }
+    Console.WriteLine("Лучшая оценка " + best);
+}
+
+
