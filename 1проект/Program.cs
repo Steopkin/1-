@@ -112,6 +112,7 @@ int[] grades = { 2, 3, 5, 4, 5,6,7,5,3,4,6,2,3,5 };
 PrintGrades(grades);
 CountGrades(grades);
 CountBest(grades);
+Count5(grades);
 static void PrintGrades(int[] grades)
 {
     foreach (int grade in grades)
@@ -147,4 +148,17 @@ static void CountBest(int[] grades)
     Console.WriteLine("Лучшая оценка " + best);
 }
 
-
+static void Count5(int[] grades)
+    
+{
+    int fives = 0;
+    foreach (int grade in grades)
+    {
+        if (grade == 5)
+        {
+            fives++;
+        }
+            
+    }
+    Console.WriteLine("пятерки  = " + fives);
+}
