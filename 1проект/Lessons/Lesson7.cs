@@ -147,7 +147,7 @@ namespace _1проект.Lessons
             }
         }
 
-        // Задача 2: дан массив оценок за четверть.
+        // Задача 2.1: дан массив оценок за четверть.
         // Вывести средний балл, лучшую оценку и количество пятёрок
         public static void QuarterGrades()
         {
@@ -158,7 +158,7 @@ namespace _1проект.Lessons
             PrintFivesCount(grades);
         }
 
-        // Задача 2: выводит все оценки из массива
+        // Задача 2.2: выводит все оценки из массива
         public static void PrintGrades(int[] grades)
         {
             foreach (int grade in grades)
@@ -168,7 +168,7 @@ namespace _1проект.Lessons
             Console.WriteLine();
         }
 
-        // Задача 2: считает и выводит средний балл
+        // Задача 2.3: считает и выводит средний балл
         public static void PrintAverageGrade(int[] grades)
         {
             int sum = 0;
@@ -179,7 +179,7 @@ namespace _1проект.Lessons
             Console.WriteLine((double)sum / grades.Length);
         }
 
-        // Задача 2: находит и выводит лучшую (самую большую) оценку
+        // Задача 2.4: находит и выводит лучшую (самую большую) оценку
         public static void PrintBestGrade(int[] grades)
         {
             int best = grades[0];
@@ -194,7 +194,7 @@ namespace _1проект.Lessons
             Console.WriteLine("Лучшая оценка " + best);
         }
 
-        // Задача 2: считает и выводит количество пятёрок
+        // Задача 2.5: считает и выводит количество пятёрок
         public static void PrintFivesCount(int[] grades)
         {
             int fives = 0;
