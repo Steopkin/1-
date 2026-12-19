@@ -27,3 +27,13 @@ static void AddBonus(int points)
 // В основной программе завести int lives = 3; , вызвать Reset(lives) и
 // вывести lives.Сначала предсказать вывод, потом запустить.
 
+int lives = 3;
+lives=Reset(lives);
+Console.WriteLine("lives = " + lives);
+
+static int Reset(int number)
+{
+    number = 0;
+    Console.WriteLine("Number = " + number);
+    return number;
+}
