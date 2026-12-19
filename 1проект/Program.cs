@@ -34,6 +34,29 @@ Console.WriteLine("lives = " + lives);
 static int Reset(int number)
 {
     number = 0;
+    if (number == 0)
+    {
+        number = 1;
+    }
     Console.WriteLine("Number = " + number);
     return number;
+}
+
+// --------------------------------------------
+
+int[] aa = { 1, 2, 3 };
+int[] bb = aa;
+bb[0] = 99;
+Console.WriteLine("aa[0] = "+ aa[0]);
+Console.WriteLine("[0] = "+ bb[0]);
+
+int[] grades = { 7, 8, 9 };
+Replace(grades);
+Console.WriteLine("Снаружи массива: "+grades[0]);
+
+
+static void Replace(int[] grades)
+{
+    grades[0] = 6;
+    Console.WriteLine("Внутри массива: "+ grades[0]);
 }
