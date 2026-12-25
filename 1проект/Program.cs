@@ -131,3 +131,24 @@ static void TakeDamage(ref int health,int damage)
     
 
 }
+
+//-----------------------------
+Console.WriteLine("Enter a number: ");
+string input = Console.ReadLine();
+
+if (int.TryParse(input, out int number))
+{
+    Console.WriteLine("You entered: " + number);
+}
+else
+{
+    Console.WriteLine("Error ");
+}
+
+int aaaa = 5;
+Numdfdf(out aaaa);
+
+static void Numdfdf(out int num)
+{
+    num = 7;
+}
