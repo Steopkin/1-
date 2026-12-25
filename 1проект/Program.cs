@@ -80,4 +80,30 @@ static void AddToAll(int[] arr, int bonus)
         arr[i] += bonus;
     }
 }
- 
+
+// ---------------------------------------
+
+int u = 11;
+int k = 8;
+Swap(ref u, ref k);
+Console.WriteLine($"Swap снаружи: {u} --- {k}");
+
+static void Swap(ref int u, ref int k)
+{
+    // вариант А
+    int i = k - u;
+    u = i + u;
+    k = k - i;
+    Console.WriteLine($"Swap внутри : {u} --- {k}");
+
+    // вариант B
+    /*
+    int tmp = u;
+    u = k;
+    k = tmp;
+    */
+}
+
+// Задание 3: Написать static void TakeDamage(ref int health, int damage) :
+// уменьшает здоровье на damage , но не ниже 0. В основной программе: health = 30 ,
+// удары по 12 в цикле while (health > 0) с выводом здоровья после каждого удара.
