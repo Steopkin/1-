@@ -65,3 +65,19 @@ static void Replace(int[] grades)
 // Задание 2: Написать static void AddToAll(int[] arr, int bonus),
 // который прибавляет bonus к каждому элементу.
 // Проверить снаружи, что массив изменился.
+
+int[] numbers = { 5, 7, 9 };
+AddToAll(numbers, 9);
+foreach(int number in numbers)
+{
+    Console.WriteLine("Число с бонусом " + number);
+}
+static void AddToAll(int[] arr, int bonus)
+    
+{
+    for (int i = 0; i < arr.Length; i++) 
+    {
+        arr[i] += bonus;
+    }
+}
+ 
