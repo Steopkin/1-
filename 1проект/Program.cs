@@ -107,3 +107,27 @@ static void Swap(ref int u, ref int k)
 // Задание 3: Написать static void TakeDamage(ref int health, int damage) :
 // уменьшает здоровье на damage , но не ниже 0. В основной программе: health = 30 ,
 // удары по 12 в цикле while (health > 0) с выводом здоровья после каждого удара.
+
+int health = 321;
+int damage = 50;
+
+while (health != 0)
+{
+    TakeDamage(ref health, damage);
+    Console.WriteLine("доровье хп" + health);
+}
+
+static void TakeDamage(ref int health,int damage)
+{
+    if (health < damage)
+    {
+        health = 0;
+
+    }
+    else
+    {
+        health -= damage;
+    }
+    
+
+}
