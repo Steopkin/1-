@@ -60,3 +60,8 @@ static void Replace(int[] grades)
     grades[0] = 6;
     Console.WriteLine("Внутри массива: "+ grades[0]);
 }
+
+// ----------------------------------------
+// Задание 2: Написать static void AddToAll(int[] arr, int bonus),
+// который прибавляет bonus к каждому элементу.
+// Проверить снаружи, что массив изменился.
